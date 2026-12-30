@@ -12,7 +12,7 @@ Raccolta dei prompt del libro omonimo: istruzioni pronte da copiare in un assist
 
 1. Inquadra il QR code stampato nel libro, oppure apri il [sito dei prompt](https://FeHo66.github.io/prompt-classe-terza/) e cerca per titolo o codice.
 2. Premi **Copia il prompt**, **Scarica** o **Stampa**.
-3. Incolla il prompt nell'assistente di intelligenza artificiale che preferisci.
+3. Incolla il prompt nell'assistente di intelligenza artificiale che preferisci (meglio nell'interfaccia per creare immagini).
 4. Controlla la scheda prima di consegnarla ai bambini.
 
 ## Avvertenze
